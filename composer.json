@@ -1,0 +1,23 @@
+{
+    "name": "farzana/stripe-gateway",
+    "description": "Custom Stripe gateway package",
+    "type": "library",
+
+    "autoload": {
+        "psr-4": {
+            "Farzana\\StripeGateway\\": "src/"
+        }
+    },
+    "extra": {
+    "laravel": {
+        "providers": [
+            "Farzana\\StripeGateway\\StripeGatewayServiceProvider"
+        ]
+    }
+}
+,
+
+    "require": {
+        "stripe/stripe-php": "^11.0"
+    }
+}

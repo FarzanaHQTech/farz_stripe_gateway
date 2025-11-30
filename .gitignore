@@ -1,0 +1,18 @@
+# Composer
+/vendor/
+composer.lock
+
+# Environment Files
+.env
+.env.*
+
+# IDE / Editor Files
+.idea/
+.vscode/
+
+# Node
+node_modules/
+
+# System Files
+.DS_Store
+Thumbs.db
