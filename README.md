@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # farz_stripe_gateway
 
 A simple and clean Stripe Payment Gateway package for Laravel applications.  
@@ -19,12 +19,26 @@ and includes automatic service provider registration.
 
 ---
 
+your project in composer.json file e 
+Add GitHub repository to your project's `composer.json`
+
+```json
+"repositories": [
+  {
+    "type": "vcs",
+    "url": "https://github.com/FarzanaHQTech/farz_stripe_gateway"
+  }
+],
+"minimum-stability": "dev",
+"prefer-stable": true
+
 ## 📦 Installation
 
 Install via composer:
 
 ```bash
-composer require farzanahqtech/farz_stripe_gateway
+composer require farzana/stripe-gateway:dev-main
+
 # Add your Stripe keys in your Laravel .env file:
 STRIPE_SECRET=sk_test_xxxxxxxxxxxxx
 STRIPE_PUBLIC=pk_test_xxxxxxxxxxxxx
