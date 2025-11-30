@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # farz_stripe_gateway
 
 A simple and clean Stripe Payment Gateway package for Laravel applications.  
@@ -65,5 +66,6 @@ Testing Routes (optional)
 #     $stripe = new StripeGateway();
 #     return $stripe->refund($id);
 # });
+
 
 
